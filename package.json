@@ -1,0 +1,15 @@
+{
+  "name": "typescript-lab-8",
+  "version": "1.0.0",
+  "description": "Console TypeScript exercises for Node.js",
+  "scripts": {
+    "check": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
